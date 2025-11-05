@@ -1,0 +1,61 @@
+Profile: 
+1. name                                                   	   -> Self Explanatory
+2. UserUID                                                   	   -> To get Unique UID from google account to identify individual users
+3. Age                                                   	   -> Self Explanatory
+4. Sex                                                   	   -> Self Explanatory
+5. Height                                                   	   -> Self Explanatory
+6. Weight                                                   	   -> Self Explanatory
+7. Tutorial on/off                                                 -> To decide wether or not to show tutorial
+8. Profile image URL                                               -> To save the Profile image 
+
+
+Reset:
+
+1. Reset T/F                                                       -> Calculated upon login. Used to calculate streak, completion of task
+2. Reminder on/off                                                 -> To decide wether or not to show notifications
+3. Reminder Details                                                -> To store the details of notification (Based on previous input)
+4. List of Reward Details                                          -> To store the list of the rewards 
+5. Reward Recieved T/F                                             -> To determine user received reward or not
+6. Streak                                                   	   -> To store streak of user. Calculated upon completion of quest
+7. Current DateTime                                                -> To determine streak
+
+Task:
+
+1. Name                                                   	   -> To store the name of the task
+2. Completion Status                                               -> Toggle to mark as complete
+3. ImageURL                                                        -> To store the Gifs 
+4. Count T/F                                                       -> To find if the task is based on count/Duration
+5. Reps/Duration                                                   -> To store number of reps/Duration of task
+
+Quest:
+1. Completion Status                                               -> Calculated upon completing each task and to provide rewards
+2. Reward Recieved T/F                                             -> To determine user received reward or not
+3. List of Task                                                    -> To store TaskList 
+4. Current DateTime                                                -> To store various days quest details
+
+Reward:
+
+1. Name
+2. List<Image>                                                     -> Different for each stars
+3. Count                                                           -> To store current count
+4. Maximum count                                                   -> To upgrade to next Level
+5. Stars 0-5                                                   	   -> Self Explanatory
+
+
+
+
+
+Functions:
+
+GetProfile:
+
+-> To get data from the user.
+
+Fields that are to be queried:
+Profile, Quest, Reward.
+
+CheckReset:
+
+-> To check whether to add the current Quest data to the DB and reset Quest data.
+
+This function should be called everytime the app is opened. Since the conditions are to be set for Everyday, reset won't work on the same day.

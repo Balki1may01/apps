@@ -1,0 +1,402 @@
+[
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3303",
+		"name": "flag",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3301",
+		"name": "frog planche",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3296",
+		"name": "front lever",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3315",
+		"name": "full maltese",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3299",
+		"name": "full planche",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3300",
+		"name": "lean planche",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3314",
+		"name": "straddle maltese",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3298",
+		"name": "straddle planche",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "0805",
+		"name": "suspended abdominal fallout",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "0858",
+		"name": "wind sprints",
+		"target": "abs",
+		"difficulty": "Advanced",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1759",
+		"name": "single leg squat (pistol) male",
+		"target": "glutes",
+		"difficulty": "Advanced",
+		"durationOrReps": 6,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1686",
+		"name": "squat to overhead reach with twist",
+		"target": "quads",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3433",
+		"name": "swimmer kicks v. 2 (male)",
+		"target": "glutes",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "0137",
+		"name": "body-up",
+		"target": "triceps",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "3302",
+		"name": "handstand",
+		"target": "triceps",
+		"difficulty": "Advanced",
+		"durationOrReps": 20,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "0471",
+		"name": "handstand push-up",
+		"target": "triceps",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "3289",
+		"name": "impossible dips",
+		"target": "triceps",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "0672",
+		"name": "reverse dip",
+		"target": "triceps",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "3291",
+		"name": "stalder press",
+		"target": "triceps",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "1273",
+		"name": "clap push up",
+		"target": "pectorals",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "0258",
+		"name": "clock push-up",
+		"target": "pectorals",
+		"difficulty": "Advanced",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "1275",
+		"name": "drop push up",
+		"target": "pectorals",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "3327",
+		"name": "full planche push-up",
+		"target": "pectorals",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "0492",
+		"name": "incline push up depth jump",
+		"target": "pectorals",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "3288",
+		"name": "korean dips",
+		"target": "pectorals",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "1306",
+		"name": "plyo push up",
+		"target": "pectorals",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "0666",
+		"name": "raise single arm push-up",
+		"target": "pectorals",
+		"difficulty": "Advanced",
+		"durationOrReps": 6,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "cardio",
+		"equipment": "body weight",
+		"id": "3223",
+		"name": "star jump (male)",
+		"target": "cardiovascular system",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "cardio",
+		"equipment": "body weight",
+		"id": "3318",
+		"name": "swing 360",
+		"target": "cardiovascular system",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "3293",
+		"name": "archer pull up",
+		"target": "lats",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "3297",
+		"name": "back lever",
+		"target": "upper back",
+		"difficulty": "Advanced",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "3295",
+		"name": "front lever reps",
+		"target": "upper back",
+		"difficulty": "Advanced",
+		"durationOrReps": 6,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "0558",
+		"name": "kipping muscle up",
+		"target": "lats",
+		"difficulty": "Advanced",
+		"durationOrReps": 5,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "3418",
+		"name": "l-pull-up",
+		"target": "lats",
+		"difficulty": "Advanced",
+		"durationOrReps": 6,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "0631",
+		"name": "muscle up",
+		"target": "lats",
+		"difficulty": "Advanced",
+		"durationOrReps": 6,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "1401",
+		"name": "muscle-up (on vertical bar)",
+		"target": "lats",
+		"difficulty": "Advanced",
+		"durationOrReps": 6,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "0638",
+		"name": "one arm chin-up",
+		"target": "lats",
+		"difficulty": "Advanced",
+		"durationOrReps": 6,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "0670",
+		"name": "rear pull-up",
+		"target": "lats",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "0674",
+		"name": "reverse grip pull-up",
+		"target": "lats",
+		"difficulty": "Advanced",
+		"durationOrReps": 6,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "3231",
+		"name": "two toe touch (male)",
+		"target": "spine",
+		"difficulty": "Advanced",
+		"durationOrReps": 8,
+		"isExDurationOrReps": false
+	}
+]

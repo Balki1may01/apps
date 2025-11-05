@@ -1,0 +1,33 @@
+Time Label
+
+
+Split-up:
+1. Stopwatch.
+2. lap.
+3. Export.
+
+
+StopWatch:
+
+1. new page
+2. Text
+3. Start/Stop button
+4. Reset button
+5. Stopwatch logic to be added.
+
+
+Transcript of the video
+
+
+	Hello guys Welcome to BU Hat Coders. Previously on this channel we had a video:"Time Label" which is an app launched in playstore. Check out the app (Link in description). The upcoming videos will be on deconstructing the app and building it from scratch. Without further ado, Lets jump in the video.
+
+
+(Video of fully working app to be displayed) As you can see, the timer here works a little different. It has InLine edit options for each lap that is customisable and can be tailored to any user.It also has a Export feature that allows us to capture the screenshot of the entire session for sharing purposes. There is no data Stored anywhere in the app(Once the user is done with the session, Just export, share, reset and repeat😇).
+
+	Now we are going to look into the app as 3 segments: 1. The stopwatch, 2. The Lap feature, 3. the Export feature.) For today's Video, we will replicate the Stopwatch of this app.
+
+(Create a new project and create the stopwatch with text, play/pause, reset features)(With video and text overlay)( VSCode with android emulator)
+
+And that will be it for this video, See you guys in the next one.
+
+

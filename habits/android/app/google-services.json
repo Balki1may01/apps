@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "811093141041",
+    "firebase_url": "https://habits-e9596-default-rtdb.firebaseio.com",
+    "project_id": "habits-e9596",
+    "storage_bucket": "habits-e9596.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811093141041:android:22aa03bf5acca198765710",
+        "android_client_info": {
+          "package_name": "com.example.habits"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "811093141041-mv0a33tq11qdmsi14baakalerke18nc4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.habits",
+            "certificate_hash": "495c616d911dcd38bd70d2c26fb7e33154f240c8"
+          }
+        },
+        {
+          "client_id": "811093141041-e6bh8vpu67e5g7m41dr7uj42rk9a36fp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAvFK5VEo7Pxk68DZsRCYH98r6mMGdP-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "811093141041-e6bh8vpu67e5g7m41dr7uj42rk9a36fp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "811093141041-ul50j9a0b58bl7eq4gt8eo75bn7fha61.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.habits"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

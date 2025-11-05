@@ -1,0 +1,792 @@
+[
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "0001",
+		"name": "3/4 sit-up",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "0267",
+		"name": "crunch (hands overhead)",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "0274",
+		"name": "crunch floor",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3202",
+		"name": "half sit-up (male)",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "1471",
+		"name": "inchworm",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3698",
+		"name": "inchworm v. 2",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3640",
+		"name": "knee touch crunch",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3147",
+		"name": "pelvic tilt",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "1687",
+		"name": "posterior step to overhead reach",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3119",
+		"name": "potty squat",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3201",
+		"name": "quarter sit-up",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "0735",
+		"name": "sit-up v. 2",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 20,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "3679",
+		"name": "sit-up with arms on chest",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "waist",
+		"equipment": "body weight",
+		"id": "2329",
+		"name": "spine twist",
+		"target": "abs",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1512",
+		"name": "all fours squad stretch",
+		"target": "quads",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3214",
+		"name": "arms apart circular toe touch (male)",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3212",
+		"name": "basic toe touch (male)",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "0130",
+		"name": "bench hip extension",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3639",
+		"name": "bent knee lying twist (male)",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1494",
+		"name": "butterfly yoga pose",
+		"target": "adductors",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1548",
+		"name": "chair leg extended stretch",
+		"target": "quads",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1511",
+		"name": "hamstring stretch",
+		"target": "hamstrings",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3218",
+		"name": "hands clasped circular toe touch (male)",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3215",
+		"name": "hands reversed clasped circular toe touch (male)",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "0555",
+		"name": "kick out sit",
+		"target": "hamstrings",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1576",
+		"name": "leg up hamstring stretch",
+		"target": "hamstrings",
+		"difficulty": "Beginner",
+		"durationOrReps": 20,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3013",
+		"name": "low glute bridge on floor",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "0613",
+		"name": "lying (side) quads stretch",
+		"target": "quads",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "0624",
+		"name": "march sit (wall)",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "0628",
+		"name": "monster walk",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3132",
+		"name": "potty squat with support",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3533",
+		"name": "quads",
+		"target": "quads",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "2571",
+		"name": "rocking frog stretch",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1585",
+		"name": "runners stretch",
+		"target": "hamstrings",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1424",
+		"name": "seated glute stretch",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "2567",
+		"name": "seated piriformis stretch",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1587",
+		"name": "seated wide angle pose sequence",
+		"target": "hamstrings",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "0710",
+		"name": "side hip abduction",
+		"target": "abductors",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "3667",
+		"name": "side lying hip adduction (male)",
+		"target": "adductors",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper legs",
+		"equipment": "body weight",
+		"id": "1418",
+		"name": "hug knees to chest",
+		"target": "glutes",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "0129",
+		"name": "bench dip (knees bent)",
+		"target": "triceps",
+		"difficulty": "Beginner",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "1399",
+		"name": "bench dip on floor",
+		"target": "triceps",
+		"difficulty": "Beginner",
+		"durationOrReps": 10,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "2398",
+		"name": "close-grip push-up (on knees)",
+		"target": "triceps",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "0643",
+		"name": "overhead triceps stretch",
+		"target": "triceps",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "0815",
+		"name": "triceps dips floor",
+		"target": "triceps",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "upper arms",
+		"equipment": "body weight",
+		"id": "0817",
+		"name": "triceps stretch",
+		"target": "triceps",
+		"difficulty": "Beginner",
+		"durationOrReps": 20,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "shoulders",
+		"equipment": "body weight",
+		"id": "0669",
+		"name": "rear deltoid stretch",
+		"target": "delts",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "neck",
+		"equipment": "body weight",
+		"id": "1403",
+		"name": "neck side stretch",
+		"target": "levator scapulae",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "neck",
+		"equipment": "body weight",
+		"id": "0716",
+		"name": "side push neck stretch",
+		"target": "levator scapulae",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "lower legs",
+		"equipment": "body weight",
+		"id": "1368",
+		"name": "ankle circles",
+		"target": "calves",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "lower legs",
+		"equipment": "body weight",
+		"id": "1373",
+		"name": "bodyweight standing calf raise",
+		"target": "calves",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "lower legs",
+		"equipment": "body weight",
+		"id": "1407",
+		"name": "calf push stretch with hands against wall",
+		"target": "calves",
+		"difficulty": "Beginner",
+		"durationOrReps": 20,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "lower legs",
+		"equipment": "body weight",
+		"id": "1377",
+		"name": "calf stretch with hands against wall",
+		"target": "calves",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "lower legs",
+		"equipment": "body weight",
+		"id": "0257",
+		"name": "circles knee stretch",
+		"target": "calves",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "lower legs",
+		"equipment": "body weight",
+		"id": "1387",
+		"name": "one leg floor calf raise",
+		"target": "calves",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "lower legs",
+		"equipment": "body weight",
+		"id": "1390",
+		"name": "seated calf stretch (male)",
+		"target": "calves",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "lower legs",
+		"equipment": "body weight",
+		"id": "1397",
+		"name": "standing calves",
+		"target": "calves",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "lower legs",
+		"equipment": "body weight",
+		"id": "1398",
+		"name": "standing calves calf stretch",
+		"target": "calves",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "lower arms",
+		"equipment": "body weight",
+		"id": "0721",
+		"name": "side wrist pull stretch",
+		"target": "forearms",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "lower arms",
+		"equipment": "body weight",
+		"id": "1428",
+		"name": "wrist circles",
+		"target": "forearms",
+		"difficulty": "Beginner",
+		"durationOrReps": 20,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "1271",
+		"name": "chest and front of shoulder stretch",
+		"target": "pectorals",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "1167",
+		"name": "dynamic chest stretch (male)",
+		"target": "pectorals",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "3211",
+		"name": "kneeling push-up (male)",
+		"target": "pectorals",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "0662",
+		"name": "push-up",
+		"target": "pectorals",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "0659",
+		"name": "push-up (wall)",
+		"target": "pectorals",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "chest",
+		"equipment": "body weight",
+		"id": "0658",
+		"name": "push-up (wall) v. 2",
+		"target": "pectorals",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "cardio",
+		"equipment": "body weight",
+		"id": "3672",
+		"name": "back and forth step",
+		"target": "cardiovascular system",
+		"difficulty": "Beginner",
+		"durationOrReps": 20,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "cardio",
+		"equipment": "body weight",
+		"id": "3221",
+		"name": "half knee bends (male)",
+		"target": "cardiovascular system",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "cardio",
+		"equipment": "body weight",
+		"id": "3636",
+		"name": "high knee against wall",
+		"target": "cardiovascular system",
+		"difficulty": "Beginner",
+		"durationOrReps": 20,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "1405",
+		"name": "back pec stretch",
+		"target": "lats",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "1346",
+		"name": "kneeling lat stretch",
+		"target": "lats",
+		"difficulty": "Beginner",
+		"durationOrReps": 20,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "0690",
+		"name": "seated lower back stretch",
+		"target": "lats",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "1358",
+		"name": "side lying floor stretch",
+		"target": "lats",
+		"difficulty": "Beginner",
+		"durationOrReps": 30,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "1362",
+		"name": "sphinx",
+		"target": "spine",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "1363",
+		"name": "spine stretch",
+		"target": "spine",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "0794",
+		"name": "standing lateral stretch",
+		"target": "lats",
+		"difficulty": "Beginner",
+		"durationOrReps": 12,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "1364",
+		"name": "standing pelvic tilt",
+		"target": "spine",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "1365",
+		"name": "upper back stretch",
+		"target": "upper back",
+		"difficulty": "Beginner",
+		"durationOrReps": 20,
+		"isExDurationOrReps": true
+	},
+	{
+		"bodyPart": "back",
+		"equipment": "body weight",
+		"id": "1366",
+		"name": "upward facing dog",
+		"target": "spine",
+		"difficulty": "Beginner",
+		"durationOrReps": 15,
+		"isExDurationOrReps": false
+	}
+]

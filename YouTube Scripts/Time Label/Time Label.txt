@@ -1,0 +1,35 @@
+Time Label
+
+
+Split-up:
+1. Stopwatch.
+2. lap.
+3. Export.
+
+
+StopWatch:
+
+1. new page
+2. Text
+3. Start/Stop button
+4. Reset button
+5. Stopwatch logic to be added.
+
+Lap:
+1. Lap Button & lap logic
+2. Lap Container
+3. Lap ListBuilder( only text and time to be displayed)
+4. TextField
+5. Adding textField to listBuilder
+
+Export
+1. new Page
+2. Total elapsed time text and time
+3. Lap Details container
+4. CloseButton
+5. Screenshot button and Widget.
+6. Passing Widget from prev.page
+7. Rendering original data
+8. Screenshot Logic.
+
+

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>811093141041-ul50j9a0b58bl7eq4gt8eo75bn7fha61.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.811093141041-ul50j9a0b58bl7eq4gt8eo75bn7fha61</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>811093141041-mv0a33tq11qdmsi14baakalerke18nc4.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyA0BteWfy7mVlZtUNrwRVCnluz163a_UBw</string>
+	<key>GCM_SENDER_ID</key>
+	<string>811093141041</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.habits</string>
+	<key>PROJECT_ID</key>
+	<string>habits-e9596</string>
+	<key>STORAGE_BUCKET</key>
+	<string>habits-e9596.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:811093141041:ios:8d16f32e6b70ed92765710</string>
+	<key>DATABASE_URL</key>
+	<string>https://habits-e9596-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
